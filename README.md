@@ -56,7 +56,7 @@ cd frontend; npm install; npm run dev
 ```
 
 - Website: http://localhost:3000
-- Staff: http://localhost:3000/staff, first login `manager@backstreet.local` / `ChangeMe123!` (change it in Settings)
+- Staff: http://localhost:3000/staff, first login: use the manager account created by the seed step, then change its password immediately in Settings
 - QR menus: Staff → Tables → each card links to `/t/<token>`
 - Customers: http://localhost:3000/login → **Sign up** with name, email and password (no phone or SMS needed)
 
