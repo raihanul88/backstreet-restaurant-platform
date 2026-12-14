@@ -1,0 +1,35 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Backend
+backend/bin/
+backend/data/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Installers kept next to the project
+*.msi
+
+# not part of the source
+.claude/
+*.db
+*.db-*
+*.exe
+/backstreet-rest-code (1)/
+/Why Documentation Matters.pdf
+/menu-card/WhatsApp*

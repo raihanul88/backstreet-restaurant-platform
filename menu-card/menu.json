@@ -1,0 +1,1011 @@
+{
+  "_about": "Backstreet Rest menu, transcribed from the owner's menu cards (Nov 2026). Prices in BDT. Each name/description is [English, Bangla, Chinese]. Edit this file and re-run import_menu.py to update the menu.",
+  "categories": [
+    {
+      "name": [
+        "Chattogram Mezbani",
+        "চট্টগ্রামের মেজবানি",
+        "吉大港梅兹巴尼宴席菜"
+      ],
+      "items": [
+        {
+          "name": [
+            "Mezbani Cholar Dal",
+            "মেজবানি ছোলার ডাল",
+            "梅兹巴尼鹰嘴豆汤"
+          ],
+          "price": 100
+        },
+        {
+          "name": [
+            "Mezbani Beef Curry",
+            "মেজবানি গরুর মাংস",
+            "梅兹巴尼咖喱牛肉"
+          ],
+          "price": 280
+        },
+        {
+          "name": [
+            "Steamed White Rice",
+            "সাদা ভাত",
+            "白米饭"
+          ],
+          "price": 20
+        },
+        {
+          "name": [
+            "Mezbani Special Package",
+            "মেজবানি প্যাকেজ",
+            "梅兹巴尼特色套餐"
+          ],
+          "price": 400,
+          "desc": [
+            "Includes rice. Extra rice ৳10 per plate.",
+            "ভাত সহ। অতিরিক্ত ভাত ৳১০ প্রতি প্লেট।",
+            "含米饭，加饭每份 ৳10。"
+          ]
+        },
+        {
+          "name": [
+            "Mutton Rezala",
+            "খাসির রেজালা",
+            "羊肉瑞扎拉"
+          ],
+          "price": 350
+        },
+        {
+          "name": [
+            "Duck Kala Bhuna",
+            "হাঁসের কালাভুনা",
+            "黑焖鸭肉"
+          ],
+          "price": 280
+        }
+      ]
+    },
+    {
+      "name": [
+        "Mawa Special",
+        "মাওয়া স্পেশাল",
+        "茂瓦特色"
+      ],
+      "items": [
+        {
+          "name": [
+            "Bhuna Khichuri",
+            "ভুনা খিচুড়ি",
+            "香炒杂豆饭"
+          ],
+          "price": 60
+        },
+        {
+          "name": [
+            "Fried Hilsa Fish",
+            "ইলিশ মাছ ভাজা",
+            "香煎鲥鱼"
+          ],
+          "price": 250
+        },
+        {
+          "name": [
+            "Fried Eggplant",
+            "বেগুন ভাজা",
+            "煎茄子"
+          ],
+          "price": 20,
+          "desc": [
+            "Price per piece.",
+            "প্রতি পিসের দাম।",
+            "每片价格。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": [
+        "Khulna's Special",
+        "খুলনার স্পেশাল",
+        "库尔纳特色"
+      ],
+      "items": [
+        {
+          "name": [
+            "Duck Chuijhal",
+            "হাঁসের চুইঝাল",
+            "楚伊辣椒炖鸭"
+          ],
+          "price": 280
+        }
+      ]
+    },
+    {
+      "name": [
+        "Biriyani & Pulao",
+        "বিরিয়ানি ও পোলাও",
+        "印度香饭与抓饭"
+      ],
+      "items": [
+        {
+          "name": [
+            "Beef Kacchi – Half",
+            "গরুর কাচ্চি – হাফ",
+            "牛肉卡奇香饭（半份）"
+          ],
+          "price": 170
+        },
+        {
+          "name": [
+            "Beef Kacchi – Full",
+            "গরুর কাচ্চি – ফুল",
+            "牛肉卡奇香饭（整份）"
+          ],
+          "price": 320
+        },
+        {
+          "name": [
+            "Chicken Pulao",
+            "মোরগ পোলাও",
+            "鸡肉抓饭"
+          ],
+          "price": 120
+        },
+        {
+          "name": [
+            "Plain Pulao",
+            "প্লেইন পোলাও",
+            "原味抓饭"
+          ],
+          "price": 50
+        },
+        {
+          "name": [
+            "Mutton Biriyani",
+            "খাসির বিরিয়ানি",
+            "羊肉香饭"
+          ],
+          "price": 240,
+          "desc": [
+            "Available on advance order only.",
+            "শুধুমাত্র অগ্রিম অর্ডারে পাওয়া যাবে।",
+            "仅接受预订。"
+          ]
+        }
+      ]
+    },
+    {
+      "name": [
+        "Dal & Bread",
+        "ডাল ও রুটি",
+        "豆汤与面饼"
+      ],
+      "items": [
+        {
+          "name": [
+            "Thick Red Lentil Soup",
+            "মসুরের ঘন ডাল",
+            "浓红扁豆汤"
+          ],
+          "price": 30
+        },
+        {
+          "name": [
+            "Tandoori Roti",
+            "তন্দুরি রুটি",
+            "馕坑烤饼"
+          ],
+          "price": 30
+        }
+      ]
+    },
+    {
+      "name": [
+        "Chinese Hot Pot",
+        "চাইনিজ হট পট",
+        "中式火锅"
+      ],
+      "itemDesc": [
+        "Hot pot ingredient — order with the broth base.",
+        "হট পট উপকরণ — ব্রথ বেসের সাথে অর্ডার করুন।",
+        "火锅配菜，需搭配锅底。"
+      ],
+      "items": [
+        {
+          "name": [
+            "Hot Pot Broth Base",
+            "হট পট ব্রথ বেস",
+            "火锅锅底"
+          ],
+          "price": 2000,
+          "desc": [
+            "Aromatic broth, served bubbling hot. Add ingredients from this section.",
+            "সুগন্ধি ঝোল, ফুটন্ত গরম পরিবেশিত। এই অংশ থেকে উপকরণ যোগ করুন।",
+            "锅底沸腾，香气四溢，可加配菜。"
+          ],
+          "photo": "photos/chinese-hot-pot--hot-pot-broth-base.jpg"
+        },
+        {
+          "name": [
+            "Chicken",
+            "মুরগির মাংস",
+            "鸡肉"
+          ],
+          "price": 280
+        },
+        {
+          "name": [
+            "Beef",
+            "গরুর মাংস",
+            "牛肉"
+          ],
+          "price": 320
+        },
+        {
+          "name": [
+            "Lamb",
+            "ভেড়ার মাংস",
+            "羊肉"
+          ],
+          "price": 350
+        },
+        {
+          "name": [
+            "Beef Tripe",
+            "গরুর ভুঁড়ি",
+            "牛肚"
+          ],
+          "price": 260
+        },
+        {
+          "name": [
+            "Beef Omasum",
+            "গরুর বই-ভুঁড়ি",
+            "牛百叶"
+          ],
+          "price": 260
+        },
+        {
+          "name": [
+            "Lamb Tripe",
+            "ভেড়ার ভুঁড়ি",
+            "羊肚"
+          ],
+          "price": 280
+        },
+        {
+          "name": [
+            "Napa Cabbage",
+            "চায়না বাঁধাকপি",
+            "白菜"
+          ],
+          "price": 120
+        },
+        {
+          "name": [
+            "Bok Choy",
+            "বক চয়",
+            "青菜"
+          ],
+          "price": 120
+        },
+        {
+          "name": [
+            "White Radish",
+            "মুলা",
+            "白萝卜"
+          ],
+          "price": 100
+        },
+        {
+          "name": [
+            "Potato",
+            "আলু",
+            "土豆"
+          ],
+          "price": 100
+        }
+      ]
+    },
+    {
+      "name": [
+        "Chaoshan Beef Ball Hot Pot",
+        "চাওশান বিফ বল হট পট",
+        "潮汕牛筋丸火锅"
+      ],
+      "itemDesc": [
+        "Chaoshan hot pot ingredient.",
+        "চাওশান হট পট উপকরণ।",
+        "潮汕火锅配菜。"
+      ],
+      "items": [
+        {
+          "name": [
+            "Beef Balls",
+            "বিফ বল",
+            "牛肉丸"
+          ],
+          "price": 320,
+          "photo": "photos/chaoshan-beef-ball-hot-pot--beef-balls.jpg"
+        },
+        {
+          "name": [
+            "Beef Tendon Balls",
+            "বিফ টেন্ডন বল",
+            "牛筋丸"
+          ],
+          "price": 350
+        },
+        {
+          "name": [
+            "Diaolong Beef",
+            "দিয়াওলং বিফ",
+            "吊龙"
+          ],
+          "price": 480
+        },
+        {
+          "name": [
+            "Spoon-handle Beef",
+            "স্পুন-হ্যান্ডেল বিফ",
+            "匙柄"
+          ],
+          "price": 460
+        },
+        {
+          "name": [
+            "Five-flower Shank",
+            "ফাইভ-ফ্লাওয়ার শ্যাঙ্ক",
+            "五花趾"
+          ],
+          "price": 520
+        },
+        {
+          "name": [
+            "Beef Fat",
+            "গরুর বুকের চর্বি",
+            "胸口朥"
+          ],
+          "price": 380
+        },
+        {
+          "name": [
+            "Beef Omasum",
+            "গরুর বই-ভুঁড়ি",
+            "牛百叶"
+          ],
+          "price": 300
+        },
+        {
+          "name": [
+            "Beef Tripe",
+            "গরুর ভুঁড়ি",
+            "牛肚"
+          ],
+          "price": 300
+        },
+        {
+          "name": [
+            "Rice Noodles",
+            "রাইস নুডলস",
+            "粿条"
+          ],
+          "price": 120
+        },
+        {
+          "name": [
+            "Corn",
+            "ভুট্টা",
+            "玉米"
+          ],
+          "price": 100
+        },
+        {
+          "name": [
+            "Shiitake Mushroom",
+            "শিতাকে মাশরুম",
+            "香菇"
+          ],
+          "price": 120
+        },
+        {
+          "name": [
+            "Bok Choy",
+            "বক চয়",
+            "青菜"
+          ],
+          "price": 120
+        }
+      ]
+    },
+    {
+      "name": [
+        "Hunan Iron Pot",
+        "হুনান আয়রন পট",
+        "湖南顶罐锅"
+      ],
+      "itemDesc": [
+        "Traditional hanging iron pot, slow-braised over open fire. Serves 3–4. Add-ons available.",
+        "ঐতিহ্যবাহী ঝুলন্ত লোহার পাত্রে খোলা আগুনে ধীরে রান্না। ৩–৪ জনের জন্য। অতিরিক্ত উপকরণ যোগ করা যায়।",
+        "传统铁吊锅，明火慢炖，现开现吃。适合3–4人，可加配菜。"
+      ],
+      "items": [
+        {
+          "name": [
+            "Iron Pot Chicken",
+            "আয়রন পট চিকেন",
+            "铁锅鸡"
+          ],
+          "price": 3000,
+          "photo": "photos/hunan-iron-pot--iron-pot-chicken.jpg"
+        },
+        {
+          "name": [
+            "Beef Pot",
+            "আয়রন পট বিফ",
+            "牛肉锅"
+          ],
+          "price": 3000,
+          "photo": "photos/hunan-iron-pot--beef-pot.jpg"
+        },
+        {
+          "name": [
+            "Lamb Pot",
+            "আয়রন পট ল্যাম্ব",
+            "羊肉锅"
+          ],
+          "price": 3000,
+          "photo": "photos/hunan-iron-pot--lamb-pot.jpg"
+        },
+        {
+          "name": [
+            "Duck Pot",
+            "আয়রন পট হাঁস",
+            "鸭子锅"
+          ],
+          "price": 3000,
+          "photo": "photos/hunan-iron-pot--duck-pot.jpg"
+        }
+      ]
+    },
+    {
+      "name": [
+        "Chinese Stir-fry",
+        "চাইনিজ স্টার-ফ্রাই",
+        "中式炒菜"
+      ],
+      "items": [
+        {
+          "name": [
+            "Smashed Cucumber",
+            "থেঁতো শসার সালাদ",
+            "凉拌黄瓜"
+          ],
+          "price": 360,
+          "photo": "photos/chinese-stir-fry--smashed-cucumber.jpg"
+        },
+        {
+          "name": [
+            "Stir-fried Bok Choy",
+            "বক চয় ভাজি",
+            "炒小青菜"
+          ],
+          "price": 320,
+          "photo": "photos/chinese-stir-fry--stir-fried-bok-choy.jpg"
+        },
+        {
+          "name": [
+            "Fried Peanuts",
+            "ভাজা চিনাবাদাম",
+            "花生米"
+          ],
+          "price": 240,
+          "photo": "photos/chinese-stir-fry--fried-peanuts.jpg"
+        },
+        {
+          "name": [
+            "Stir-fried Beef",
+            "গরুর মাংস স্টার-ফ্রাই",
+            "小炒牛肉"
+          ],
+          "price": 840,
+          "photo": "photos/chinese-stir-fry--stir-fried-beef.jpg"
+        },
+        {
+          "name": [
+            "Stir-fried Lamb",
+            "ভেড়ার মাংস স্টার-ফ্রাই",
+            "小炒羊肉"
+          ],
+          "price": 900,
+          "photo": "photos/chinese-stir-fry--stir-fried-lamb.jpg"
+        },
+        {
+          "name": [
+            "Cumin Beef",
+            "জিরা গরুর মাংস",
+            "孜然牛肉"
+          ],
+          "price": 900,
+          "photo": "photos/chinese-stir-fry--cumin-beef.jpg"
+        },
+        {
+          "name": [
+            "Cumin Lamb",
+            "জিরা ভেড়ার মাংস",
+            "孜然羊肉"
+          ],
+          "price": 960,
+          "photo": "photos/chinese-stir-fry--cumin-lamb.jpg"
+        },
+        {
+          "name": [
+            "Spicy Diced Chicken",
+            "ঝাল চিকেন কিউব",
+            "辣子鸡丁"
+          ],
+          "price": 760,
+          "photo": "photos/chinese-stir-fry--spicy-diced-chicken.jpg"
+        },
+        {
+          "name": [
+            "Braised Goose",
+            "রাজহাঁস ভুনা",
+            "炖大鹅"
+          ],
+          "price": 1500,
+          "photo": "photos/chinese-stir-fry--braised-goose.jpg"
+        }
+      ]
+    },
+    {
+      "name": [
+        "Home-style Dishes",
+        "ঘরোয়া চাইনিজ রান্না",
+        "家常炒菜"
+      ],
+      "items": [
+        {
+          "name": [
+            "Tomato & Scrambled Egg",
+            "টমেটো ডিম ভাজি",
+            "番茄炒蛋"
+          ],
+          "price": 440
+        },
+        {
+          "name": [
+            "Three Fried Treasures",
+            "তিন সবজির ভাজি",
+            "地三鲜"
+          ],
+          "price": 520
+        },
+        {
+          "name": [
+            "Shredded Pork with Green Pepper",
+            "সবুজ মরিচ দিয়ে পর্ক কুচি",
+            "青椒肉丝"
+          ],
+          "price": 640
+        },
+        {
+          "name": [
+            "Dry-fried Green Beans",
+            "শুকনো ভাজা শিম",
+            "干煸豆角"
+          ],
+          "price": 560
+        },
+        {
+          "name": [
+            "Stir-fried Bean Sprouts",
+            "বিন স্প্রাউট ভাজি",
+            "炒豆芽"
+          ],
+          "price": 360
+        },
+        {
+          "name": [
+            "Hand-torn Cabbage",
+            "হাতে ছেঁড়া বাঁধাকপি ভাজি",
+            "手撕包菜"
+          ],
+          "price": 400
+        },
+        {
+          "name": [
+            "Yuxiang Shredded Pork",
+            "ইউশিয়াং পর্ক কুচি",
+            "鱼香肉丝"
+          ],
+          "price": 680
+        },
+        {
+          "name": [
+            "Chives & Scrambled Egg",
+            "চাইভস দিয়ে ডিম ভাজি",
+            "韭菜炒蛋"
+          ],
+          "price": 440
+        },
+        {
+          "name": [
+            "Hot & Sour Shredded Potato",
+            "টক-ঝাল আলু কুচি",
+            "酸辣土豆丝"
+          ],
+          "price": 360
+        },
+        {
+          "name": [
+            "Mushroom & Bok Choy",
+            "মাশরুম ও বক চয়",
+            "香菇青菜"
+          ],
+          "price": 440
+        },
+        {
+          "name": [
+            "Kung Pao Chicken",
+            "কুং পাও চিকেন",
+            "宫保鸡丁"
+          ],
+          "price": 720
+        },
+        {
+          "name": [
+            "Garlic Stem & Pork",
+            "রসুনের ডাঁটা দিয়ে পর্ক",
+            "蒜薹炒肉"
+          ],
+          "price": 640
+        },
+        {
+          "name": [
+            "Stir-fried Water Spinach",
+            "কলমি শাক ভাজি",
+            "空心菜"
+          ],
+          "price": 400
+        },
+        {
+          "name": [
+            "Braised Beef & Potato",
+            "আলু দিয়ে গরুর মাংস ভুনা",
+            "土豆炖牛腩"
+          ],
+          "price": 840
+        },
+        {
+          "name": [
+            "Mapo Tofu",
+            "মাপো টোফু",
+            "麻婆豆腐"
+          ],
+          "price": 480
+        },
+        {
+          "name": [
+            "Hot & Sour Cabbage",
+            "টক-ঝাল বাঁধাকপি",
+            "酸辣白菜"
+          ],
+          "price": 400
+        },
+        {
+          "name": [
+            "Cold Sesame Wood Ear",
+            "তিল দিয়ে উড-ইয়ার মাশরুম সালাদ",
+            "凉拌木耳"
+          ],
+          "price": 400
+        },
+        {
+          "name": [
+            "Wood Ear & Pork",
+            "উড-ইয়ার মাশরুম দিয়ে পর্ক",
+            "木耳炒肉"
+          ],
+          "price": 640
+        },
+        {
+          "name": [
+            "Braised Eggplant",
+            "বেগুন ভুনা",
+            "红烧茄子"
+          ],
+          "price": 520
+        },
+        {
+          "name": [
+            "Celery & Dried Tofu",
+            "সেলারি ও শুকনো টোফু",
+            "香干芹菜"
+          ],
+          "price": 480
+        }
+      ]
+    },
+    {
+      "name": [
+        "BBQ Skewers",
+        "বারবিকিউ শিক",
+        "户外烧烤"
+      ],
+      "items": [
+        {
+          "name": [
+            "Grilled Lamb Skewers",
+            "ভেড়ার মাংসের শিক",
+            "烤羊肉串"
+          ],
+          "price": 180,
+          "photo": "photos/bbq-skewers--grilled-lamb-skewers.jpg"
+        },
+        {
+          "name": [
+            "Grilled Beef Skewers",
+            "গরুর মাংসের শিক",
+            "烤牛肉串"
+          ],
+          "price": 150,
+          "photo": "photos/bbq-skewers--grilled-beef-skewers.jpg"
+        },
+        {
+          "name": [
+            "Grilled Squid Skewers",
+            "স্কুইডের শিক",
+            "烤鱿鱼串"
+          ],
+          "price": 120,
+          "photo": "photos/bbq-skewers--grilled-squid-skewers.jpg"
+        },
+        {
+          "name": [
+            "Grilled Chicken Wings",
+            "গ্রিলড চিকেন উইংস",
+            "烤鸡翅"
+          ],
+          "price": 100,
+          "photo": "photos/bbq-skewers--grilled-chicken-wings.jpg"
+        },
+        {
+          "name": [
+            "Grilled Chicken Legs",
+            "গ্রিলড চিকেন লেগ",
+            "烤鸡腿"
+          ],
+          "price": 120,
+          "photo": "photos/bbq-skewers--grilled-chicken-legs.jpg"
+        },
+        {
+          "name": [
+            "Grilled Chicken Gizzards",
+            "গ্রিলড মুরগির গিলা",
+            "烤鸡胗"
+          ],
+          "price": 80,
+          "photo": "photos/bbq-skewers--grilled-chicken-gizzards.jpg"
+        },
+        {
+          "name": [
+            "Grilled Chili Peppers",
+            "গ্রিলড মরিচ",
+            "烤辣椒"
+          ],
+          "price": 60,
+          "photo": "photos/bbq-skewers--grilled-chili-peppers.jpg"
+        },
+        {
+          "name": [
+            "Grilled Eggplant",
+            "গ্রিলড বেগুন",
+            "烤茄子"
+          ],
+          "price": 120,
+          "photo": "photos/bbq-skewers--grilled-eggplant.jpg"
+        },
+        {
+          "name": [
+            "Grilled Potato Skewers",
+            "আলুর শিক",
+            "烤土豆"
+          ],
+          "price": 60,
+          "photo": "photos/bbq-skewers--grilled-potato-skewers.jpg"
+        },
+        {
+          "name": [
+            "Grilled Mini Buns",
+            "গ্রিলড মিনি বান",
+            "烤小馒头"
+          ],
+          "price": 100,
+          "photo": "photos/bbq-skewers--grilled-mini-buns.jpg"
+        },
+        {
+          "name": [
+            "Grilled Rice Cakes",
+            "গ্রিলড রাইস কেক",
+            "烤糍粑"
+          ],
+          "price": 200,
+          "photo": "photos/bbq-skewers--grilled-rice-cakes.jpg"
+        },
+        {
+          "name": [
+            "Grilled Corn",
+            "গ্রিলড ভুট্টা",
+            "烤玉米"
+          ],
+          "price": 150,
+          "photo": "photos/bbq-skewers--grilled-corn.jpg"
+        },
+        {
+          "name": [
+            "Grilled Shiitake Mushrooms",
+            "গ্রিলড শিতাকে মাশরুম",
+            "烤香菇"
+          ],
+          "price": 90,
+          "photo": "photos/bbq-skewers--grilled-shiitake-mushrooms.jpg"
+        }
+      ]
+    },
+    {
+      "name": [
+        "Fruit Tea",
+        "ফ্রুট টি",
+        "果茶"
+      ],
+      "items": [
+        {
+          "name": [
+            "Iced Lemon Fruit Tea",
+            "লেবু আইসড ফ্রুট টি",
+            "柠檬冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-lemon-fruit-tea.jpg"
+        },
+        {
+          "name": [
+            "Iced Strawberry Fruit Tea",
+            "স্ট্রবেরি আইসড ফ্রুট টি",
+            "草莓冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-strawberry-fruit-tea.jpg"
+        },
+        {
+          "name": [
+            "Iced Watermelon Fruit Tea",
+            "তরমুজ আইসড ফ্রুট টি",
+            "西瓜冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-watermelon-fruit-tea.jpg"
+        },
+        {
+          "name": [
+            "Iced Peach Fruit Tea",
+            "পিচ আইসড ফ্রুট টি",
+            "蜜桃冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-peach-fruit-tea.jpg"
+        },
+        {
+          "name": [
+            "Iced Green Grape Fruit Tea",
+            "সবুজ আঙুর আইসড ফ্রুট টি",
+            "青提冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-green-grape-fruit-tea.jpg"
+        },
+        {
+          "name": [
+            "Iced Orange Fruit Tea",
+            "কমলা আইসড ফ্রুট টি",
+            "柳橙冰果茶"
+          ],
+          "price": 130,
+          "photo": "photos/fruit-tea--iced-orange-fruit-tea.jpg"
+        }
+      ]
+    },
+    {
+      "name": [
+        "Stove-boiled Tea",
+        "চুলায় ফোটানো চা",
+        "围炉煮茶"
+      ],
+      "items": [
+        {
+          "name": [
+            "Rose Milk Tea Set",
+            "রোজ মিল্ক টি সেট",
+            "玫瑰奶茶套餐"
+          ],
+          "price": 680,
+          "desc": [
+            "Slow-brewed over charcoal, with seasonal fruit & snacks.",
+            "কয়লার আগুনে ধীরে তৈরি, মৌসুমি ফল ও নাস্তা সহ।",
+            "炭火慢煮，配时令水果与小食。"
+          ],
+          "photo": "photos/stove-boiled-tea--rose-milk-tea-set.jpg"
+        },
+        {
+          "name": [
+            "Charcoal Stove Tea Set",
+            "কয়লার চুলার চা সেট",
+            "炭炉煮茶套餐"
+          ],
+          "price": 680,
+          "desc": [
+            "Three teapots, serves 3–4.",
+            "তিনটি চায়ের পাত্র, ৩–৪ জনের জন্য।",
+            "一炉三味，适合3–4人。"
+          ],
+          "photo": "photos/stove-boiled-tea--charcoal-stove-tea-set.jpg"
+        },
+        {
+          "name": [
+            "Osmanthus Oolong",
+            "ওসমান্থাস উলং চা",
+            "桂花乌龙"
+          ],
+          "price": 680,
+          "desc": [
+            "With persimmon, chestnut & peanuts.",
+            "পার্সিমন, চেস্টনাট ও চিনাবাদাম সহ।",
+            "清甜回甘，配柿子栗子花生。"
+          ],
+          "photo": "photos/stove-boiled-tea--osmanthus-oolong.jpg"
+        },
+        {
+          "name": [
+            "Red Date Ginger Milk",
+            "লাল খেজুর ও আদার দুধ চা",
+            "红枣姜奶"
+          ],
+          "price": 680,
+          "desc": [
+            "With orange and rice cake.",
+            "কমলা ও রাইস কেক সহ।",
+            "暖身驱寒，配橘子和年糕。"
+          ],
+          "photo": "photos/stove-boiled-tea--red-date-ginger-milk.jpg"
+        },
+        {
+          "name": [
+            "Persimmon & Rice Cake Tea",
+            "পার্সিমন ও রাইস কেক চা",
+            "柿柿如意煮茶"
+          ],
+          "price": 680,
+          "desc": [
+            "With persimmon, rice cake & purple potato.",
+            "পার্সিমন, রাইস কেক ও বেগুনি মিষ্টি আলু সহ।",
+            "柿子年糕，配紫薯与鲜果。"
+          ],
+          "photo": "photos/stove-boiled-tea--persimmon-rice-cake-tea.jpg"
+        },
+        {
+          "name": [
+            "Charcoal-Grilled Rice Cake",
+            "কয়লায় সেঁকা রাইস কেক",
+            "炭烤糍粑"
+          ],
+          "price": 680,
+          "desc": [
+            "Charcoal-grilled, served with hot pot tea.",
+            "কয়লায় সেঁকা, গরম চায়ের সাথে পরিবেশিত।",
+            "炭火现烤，配陶壶热茶。"
+          ],
+          "photo": "photos/stove-boiled-tea--charcoal-grilled-rice-cake.jpg"
+        }
+      ]
+    }
+  ]
+}
